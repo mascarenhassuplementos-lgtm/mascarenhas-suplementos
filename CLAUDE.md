@@ -3,9 +3,35 @@
 > Arquivo de memória do projeto. Numa conversa nova com o Claude, envie este arquivo
 > (ou conecte o repositório) e diga: **"Leia o CLAUDE.md e continue de onde paramos."**
 > Atualize a seção "Histórico" ao fim de cada sessão.
-> Última atualização: **14/11/2026, 19h30**.
+> Última atualização: **11/12/2026**.
 
-## A loja
+## Sobre o Rafael (dono) — ler primeiro
+
+Entrevista feita em 11/12/2026.
+
+- **Nome:** Rafael. Trabalha **sozinho**, sem sócio nem funcionários.
+- **Negócio principal hoje: Farol Digital**, uma empresa de **criação de sites**. Ele faz os sites **com o Claude**.
+- **Mascarenhas Suplementos está PARADA** no momento (loja 100% virtual). Só mexer nela se ele pedir.
+- **Foco atual:** ajudar **somente no Farol Digital**. O projeto deve crescer até virar a principal fonte de renda.
+
+### Farol Digital
+
+- **Preço:** **R$ 299,90** pela criação do site + **R$ 50,00/mês** de manutenção.
+- **Clientes:** nenhum fechado ainda (dez/2026).
+- **Meta:** **fechar o 1º cliente no mês.**
+- **Nichos:** ainda procurando. Quer testar vários nichos com potencial para vender sites.
+- **Marca:** já tem logo (está no perfil do WhatsApp). Sem nome registrado e sem Instagram. Usa o
+  **WhatsApp pessoal** para o Farol.
+- Portfólio: não informado (perguntar se já tem sites prontos para mostrar).
+
+### Como trabalhar com o Rafael
+
+- **Usa o Claude pelo celular.** Respostas **curtas e diretas**: o essencial e o próximo passo. Detalhes só se ele pedir.
+- **Linguagem bem simples, passo a passo**, sem termos técnicos. Quando ele precisar fazer algo, dizer exatamente onde tocar.
+- **Autonomia "faz e me avisa":** coisas internas (arquivos, rascunhos, sites de teste) o Claude faz direto.
+  **Perguntar antes** de publicar, enviar mensagem/email ou gastar dinheiro.
+
+## A loja (Mascarenhas Suplementos — parada)
 
 - **Nome:** Mascarenhas Suplementos — loja de suplementos em **Salvador/BA**.
 - **Lema (bio do Instagram):** "A glória da segunda casa será maior – Ageu 2:9".
@@ -106,6 +132,9 @@
 - [ ] Conseguir a logo em alta resolução. Decidir se a Shopify continua.
 
 ## Histórico
+
+- **11/12/2026** — Entrevista com o Rafael: foco agora é o **Farol Digital** (criação de sites); a loja está parada.
+  Seção "Sobre o Rafael" criada no topo deste arquivo.
 
 - **24/11/2026** — Funil de vendas com **Lista VIP** (lista de transmissão do WhatsApp). Primeira Oferta da Semana para 30/11
   em `catalogo/lista-vip/`. Faixa "Entrar na Lista VIP" no site (`#lista-vip`, depois dos produtos) e atalho no topo;
