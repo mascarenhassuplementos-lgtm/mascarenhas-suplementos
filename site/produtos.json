@@ -12,11 +12,12 @@
    "estoque": 2,
    "validade": "2027-01",
    "prazo_cliente_horas": 24,
-   "disponivel": true,
-   "entrega_rapida": true,
+   "disponivel": false,
+   "entrega_rapida": false,
    "pronta_entrega": true,
    "fonte": "estoque",
-   "novo_em": "2026-11-18"
+   "novo_em": "2026-11-18",
+   "oculto_motivo": "retirado a pedido do dono em 18/12"
   },
   {
    "id": "pe-cromo-nutrata-120",
@@ -28,11 +29,12 @@
    "estoque": 3,
    "validade": "2027-06",
    "prazo_cliente_horas": 24,
-   "disponivel": true,
-   "entrega_rapida": true,
+   "disponivel": false,
+   "entrega_rapida": false,
    "pronta_entrega": true,
    "fonte": "estoque",
-   "novo_em": "2026-11-18"
+   "novo_em": "2026-11-18",
+   "oculto_motivo": "retirado a pedido do dono em 18/12"
   },
   {
    "id": "pe-hepatofor-60",
@@ -44,11 +46,12 @@
    "estoque": 2,
    "validade": "2027-05",
    "prazo_cliente_horas": 24,
-   "disponivel": true,
-   "entrega_rapida": true,
+   "disponivel": false,
+   "entrega_rapida": false,
    "pronta_entrega": true,
    "fonte": "estoque",
-   "novo_em": "2026-11-18"
+   "novo_em": "2026-11-18",
+   "oculto_motivo": "retirado a pedido do dono em 18/12"
   },
   {
    "id": "pe-true-spirulina-120",
@@ -60,11 +63,12 @@
    "estoque": 1,
    "validade": "2027-05",
    "prazo_cliente_horas": 24,
-   "disponivel": true,
-   "entrega_rapida": true,
+   "disponivel": false,
+   "entrega_rapida": false,
    "pronta_entrega": true,
    "fonte": "estoque",
-   "novo_em": "2026-11-18"
+   "novo_em": "2026-11-18",
+   "oculto_motivo": "retirado a pedido do dono em 18/12"
   },
   {
    "id": "pe-now-cromo-100",
@@ -76,11 +80,12 @@
    "estoque": 1,
    "validade": "2028-10",
    "prazo_cliente_horas": 24,
-   "disponivel": true,
-   "entrega_rapida": true,
+   "disponivel": false,
+   "entrega_rapida": false,
    "pronta_entrega": true,
    "fonte": "estoque",
-   "novo_em": "2026-11-18"
+   "novo_em": "2026-11-18",
+   "oculto_motivo": "retirado a pedido do dono em 18/12"
   },
   {
    "id": "pe-k2-pluri-120",
@@ -92,11 +97,12 @@
    "estoque": 1,
    "validade": "2027-01",
    "prazo_cliente_horas": 24,
-   "disponivel": true,
-   "entrega_rapida": true,
+   "disponivel": false,
+   "entrega_rapida": false,
    "pronta_entrega": true,
    "fonte": "estoque",
-   "novo_em": "2026-11-18"
+   "novo_em": "2026-11-18",
+   "oculto_motivo": "retirado a pedido do dono em 18/12"
   },
   {
    "id": "growth-250",
